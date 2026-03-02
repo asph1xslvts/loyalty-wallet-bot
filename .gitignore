@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+cards.sqlite3
+bot_token.txt
+.env
+.vscode/
